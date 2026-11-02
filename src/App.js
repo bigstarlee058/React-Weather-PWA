@@ -1,6 +1,9 @@
 import React, { useState } from 'react'
 import { fetchWeather } from './api/fetchWeather';
 import './App.css';
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 const App = () => {
     const [query, setQuery] = useState('');
